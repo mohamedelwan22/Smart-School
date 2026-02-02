@@ -1,4 +1,4 @@
-# Grade Gain Backend
+# Smart-School
 
 Comprehensive quiz and educational platform backend built with Django REST Framework.
 
